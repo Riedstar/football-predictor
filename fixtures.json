@@ -41,8 +41,8 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
                 "position": "3",
                 "record": "7W 4D 3L",
-                "last_5": "LWDWW",
-                "full_form": "LWDWW",
+                "last_5": "LLWDW",
+                "full_form": "LLWDW",
                 "avg_gf": 1.5,
                 "avg_ga": 1.07
             },
@@ -103,102 +103,30 @@
     },
     "England - EFL Championship": {
         "teams": {
-            "Derby County": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-                "position": "24",
-                "record": "2W 6D 11L",
-                "last_5": "DDLLW",
-                "full_form": "DDLLW",
-                "avg_gf": 0.79,
-                "avg_ga": 1.89
-            },
-            "Bristol City": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
-                "position": "19",
-                "record": "5W 4D 10L",
-                "last_5": "LLDLL",
-                "full_form": "LLDLL",
-                "avg_gf": 1.0,
-                "avg_ga": 1.68
-            },
-            "Lincoln City": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
-                "position": "21",
-                "record": "4W 4D 11L",
-                "last_5": "LDLLL",
-                "full_form": "LDLLL",
-                "avg_gf": 0.89,
-                "avg_ga": 1.79
-            },
-            "Stoke City": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-                "position": "4",
-                "record": "12W 2D 5L",
-                "last_5": "DLWWW",
-                "full_form": "DLWWW",
-                "avg_gf": 1.47,
-                "avg_ga": 1.05
-            },
-            "Preston North End": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-                "position": "23",
-                "record": "3W 5D 11L",
-                "last_5": "DDWDW",
-                "full_form": "DDWDW",
-                "avg_gf": 1.05,
-                "avg_ga": 1.74
-            },
-            "Portsmouth": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+            "Bolton Wanderers": {
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
                 "position": "15",
-                "record": "7W 5D 7L",
-                "last_5": "DLWDL",
-                "full_form": "DLWDL",
-                "avg_gf": 1.16,
-                "avg_ga": 1.16
+                "record": "8W 3D 9L",
+                "last_5": "WWWLD",
+                "full_form": "WWWLD",
+                "avg_gf": 1.55,
+                "avg_ga": 1.85
             },
-            "Southampton": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
-                "position": "7",
-                "record": "10W 5D 4L",
-                "last_5": "DWDWL",
-                "full_form": "DWDWL",
-                "avg_gf": 1.84,
-                "avg_ga": 1.05
-            },
-            "Burnley": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-                "position": "22",
-                "record": "2W 9D 8L",
-                "last_5": "DWLDL",
-                "full_form": "DWLDL",
-                "avg_gf": 1.37,
-                "avg_ga": 1.89
+            "Wrexham": {
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+                "position": "10",
+                "record": "7W 8D 5L",
+                "last_5": "WDWDW",
+                "full_form": "WDWDW",
+                "avg_gf": 1.2,
+                "avg_ga": 1.1
             }
         },
         "fixtures": [
             {
-                "home": "Derby County",
-                "away": "Bristol City",
-                "date": "2026-12-09",
-                "time": "19:45"
-            },
-            {
-                "home": "Lincoln City",
-                "away": "Stoke City",
-                "date": "2026-12-09",
-                "time": "19:45"
-            },
-            {
-                "home": "Preston North End",
-                "away": "Portsmouth",
-                "date": "2026-12-09",
-                "time": "19:45"
-            },
-            {
-                "home": "Southampton",
-                "away": "Burnley",
-                "date": "2026-12-09",
+                "home": "Bolton Wanderers",
+                "away": "Wrexham",
+                "date": "2026-12-11",
                 "time": "20:00"
             }
         ]
@@ -235,31 +163,31 @@
     },
     "Spain - La Liga": {
         "teams": {
-            "Rayo Vallecano": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-                "position": "13",
-                "record": "5W 3D 6L",
-                "last_5": "DLWLL",
-                "full_form": "DLWLL",
-                "avg_gf": 1.29,
-                "avg_ga": 1.64
+            "Elche": {
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+                "position": "19",
+                "record": "2W 5D 8L",
+                "last_5": "DLLDL",
+                "full_form": "DLLDL",
+                "avg_gf": 1.13,
+                "avg_ga": 1.73
             },
-            "Athletic Club": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-                "position": "8",
-                "record": "5W 5D 4L",
-                "last_5": "DWWLD",
-                "full_form": "DWWLD",
-                "avg_gf": 1.43,
-                "avg_ga": 1.14
+            "Sevilla": {
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+                "position": "5",
+                "record": "7W 4D 4L",
+                "last_5": "WWWDD",
+                "full_form": "WWWDD",
+                "avg_gf": 1.87,
+                "avg_ga": 1.53
             }
         },
         "fixtures": [
             {
-                "home": "Rayo Vallecano",
-                "away": "Athletic Club",
-                "date": "2026-12-09",
-                "time": "19:00"
+                "home": "Elche",
+                "away": "Sevilla",
+                "date": "2026-12-11",
+                "time": "20:00"
             }
         ]
     },
@@ -384,7 +312,7 @@
             },
             "Shakhtar Donetsk": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-                "position": "19",
+                "position": "21",
                 "record": "2W 1D 3L",
                 "last_5": "WLLLW",
                 "full_form": "WLLLW",
@@ -393,129 +321,129 @@
             },
             "Arsenal": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-                "position": "7",
-                "record": "3W 2D 0L",
-                "last_5": "DDDDD",
-                "full_form": "DDDDD",
-                "avg_gf": 1.8,
-                "avg_ga": 0.8
+                "position": "9",
+                "record": "3W 2D 1L",
+                "last_5": "LDDDD",
+                "full_form": "LDDDD",
+                "avg_gf": 1.83,
+                "avg_ga": 1.33
             },
             "Real Madrid": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-                "position": "2",
-                "record": "5W 0D 0L",
-                "last_5": "DWLWW",
-                "full_form": "DWLWW",
-                "avg_gf": 3.6,
-                "avg_ga": 1.6
+                "position": "1",
+                "record": "6W 0D 0L",
+                "last_5": "WDWLW",
+                "full_form": "WDWLW",
+                "avg_gf": 3.67,
+                "avg_ga": 1.67
             },
             "Borussia Dortmund": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-                "position": "11",
-                "record": "3W 1D 1L",
-                "last_5": "WLLDW",
-                "full_form": "WLLDW",
-                "avg_gf": 1.6,
-                "avg_ga": 1.2
+                "position": "6",
+                "record": "4W 1D 1L",
+                "last_5": "WWLLD",
+                "full_form": "WWLLD",
+                "avg_gf": 1.67,
+                "avg_ga": 1.17
             },
             "Internazionale": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
                 "position": "13",
-                "record": "3W 0D 2L",
-                "last_5": "DWWWD",
-                "full_form": "DWWWD",
-                "avg_gf": 2.0,
-                "avg_ga": 1.2
+                "record": "3W 0D 3L",
+                "last_5": "LDWWW",
+                "full_form": "LDWWW",
+                "avg_gf": 1.83,
+                "avg_ga": 1.33
             },
             "LASK Linz": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
-                "position": "27",
-                "record": "2W 0D 3L",
-                "last_5": "WDLWW",
-                "full_form": "WDLWW",
+                "position": "22",
+                "record": "2W 1D 3L",
+                "last_5": "DWDLW",
+                "full_form": "DWDLW",
                 "avg_gf": 2.0,
                 "avg_ga": 2.0
             },
             "Fenerbahce": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-                "position": "18",
-                "record": "2W 2D 1L",
-                "last_5": "DWWDW",
-                "full_form": "DWWDW",
-                "avg_gf": 1.4,
-                "avg_ga": 2.2
+                "position": "17",
+                "record": "2W 3D 1L",
+                "last_5": "DDWWD",
+                "full_form": "DDWWD",
+                "avg_gf": 1.5,
+                "avg_ga": 2.17
             },
             "Lens": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-                "position": "35",
-                "record": "1W 0D 4L",
-                "last_5": "LWLDL",
-                "full_form": "LWLDL",
-                "avg_gf": 1.0,
-                "avg_ga": 3.8
+                "position": "30",
+                "record": "2W 0D 4L",
+                "last_5": "WLWLD",
+                "full_form": "WLWLD",
+                "avg_gf": 1.5,
+                "avg_ga": 3.17
             },
             "Bodo/Glimt": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-                "position": "25",
-                "record": "2W 1D 2L",
-                "last_5": "WWWWW",
-                "full_form": "WWWWW",
-                "avg_gf": 1.0,
-                "avg_ga": 1.8
+                "position": "28",
+                "record": "2W 1D 3L",
+                "last_5": "LWWWW",
+                "full_form": "LWWWW",
+                "avg_gf": 0.83,
+                "avg_ga": 2.17
             },
             "Liverpool": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-                "position": "6",
-                "record": "4W 0D 1L",
-                "last_5": "LWDWW",
-                "full_form": "LWDWW",
-                "avg_gf": 3.4,
+                "position": "7",
+                "record": "4W 0D 2L",
+                "last_5": "LLWDW",
+                "full_form": "LLWDW",
+                "avg_gf": 3.0,
                 "avg_ga": 2.0
             },
             "FC Porto": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-                "position": "28",
-                "record": "2W 0D 3L",
-                "last_5": "DWWWW",
-                "full_form": "DWWWW",
-                "avg_gf": 1.4,
-                "avg_ga": 1.4
+                "position": "14",
+                "record": "3W 0D 3L",
+                "last_5": "WDWWW",
+                "full_form": "WDWWW",
+                "avg_gf": 1.5,
+                "avg_ga": 1.33
             },
             "PSV Eindhoven": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
                 "position": "31",
-                "record": "1W 1D 3L",
-                "last_5": "WWLWW",
-                "full_form": "WWLWW",
-                "avg_gf": 0.8,
-                "avg_ga": 1.8
+                "record": "1W 2D 3L",
+                "last_5": "DWWLW",
+                "full_form": "DWWLW",
+                "avg_gf": 0.83,
+                "avg_ga": 1.67
             },
             "Atlético Madrid": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-                "position": "21",
-                "record": "2W 1D 2L",
-                "last_5": "LLWWW",
-                "full_form": "LLWWW",
-                "avg_gf": 1.2,
+                "position": "19",
+                "record": "2W 2D 2L",
+                "last_5": "DLLWW",
+                "full_form": "DLLWW",
+                "avg_gf": 1.17,
                 "avg_ga": 1.0
             },
             "VfB Stuttgart": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-                "position": "20",
-                "record": "2W 1D 2L",
-                "last_5": "LWDLD",
-                "full_form": "LWDLD",
-                "avg_gf": 1.4,
-                "avg_ga": 1.2
+                "position": "23",
+                "record": "2W 1D 3L",
+                "last_5": "LLWDL",
+                "full_form": "LLWDL",
+                "avg_gf": 1.17,
+                "avg_ga": 1.17
             },
             "Lille": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-                "position": "30",
-                "record": "1W 1D 3L",
-                "last_5": "DLWLW",
-                "full_form": "DLWLW",
-                "avg_gf": 1.2,
-                "avg_ga": 2.2
+                "position": "27",
+                "record": "2W 1D 3L",
+                "last_5": "WDLWL",
+                "full_form": "WDLWL",
+                "avg_gf": 1.17,
+                "avg_ga": 1.83
             }
         },
         "fixtures": [
@@ -579,327 +507,327 @@
         "teams": {
             "Anderlecht": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
-                "position": "11",
-                "record": "3W 0D 2L",
-                "last_5": "WWWDW",
-                "full_form": "WWWDW",
-                "avg_gf": 1.8,
-                "avg_ga": 0.8
+                "position": "15",
+                "record": "3W 0D 3L",
+                "last_5": "LWWWD",
+                "full_form": "LWWWD",
+                "avg_gf": 1.67,
+                "avg_ga": 1.33
             },
             "TSG Hoffenheim": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-                "position": "15",
-                "record": "2W 1D 2L",
-                "last_5": "DLWLW",
-                "full_form": "DLWLW",
-                "avg_gf": 1.8,
-                "avg_ga": 1.4
+                "position": "10",
+                "record": "3W 1D 2L",
+                "last_5": "WDLWL",
+                "full_form": "WDLWL",
+                "avg_gf": 2.17,
+                "avg_ga": 1.33
             },
             "Ararat-Armenia": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
                 "position": "36",
-                "record": "0W 0D 5L",
-                "last_5": "DLLLL",
-                "full_form": "DLLLL",
-                "avg_gf": 0.8,
-                "avg_ga": 3.2
+                "record": "0W 0D 6L",
+                "last_5": "LLLLL",
+                "full_form": "LLLLL",
+                "avg_gf": 1.0,
+                "avg_ga": 3.17
             },
             "NEC Nijmegen": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-                "position": "8",
-                "record": "3W 1D 1L",
-                "last_5": "WLWLW",
-                "full_form": "WLWLW",
-                "avg_gf": 2.2,
+                "position": "6",
+                "record": "4W 1D 1L",
+                "last_5": "WWLWL",
+                "full_form": "WWLWL",
+                "avg_gf": 2.33,
                 "avg_ga": 2.0
             },
             "AZ Alkmaar": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-                "position": "10",
-                "record": "3W 0D 2L",
-                "last_5": "LDWWW",
-                "full_form": "LDWWW",
-                "avg_gf": 2.2,
-                "avg_ga": 1.2
+                "position": "8",
+                "record": "4W 0D 2L",
+                "last_5": "WLDWW",
+                "full_form": "WLDWW",
+                "avg_gf": 2.0,
+                "avg_ga": 1.0
             },
             "SK Sturm Graz": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
-                "position": "31",
-                "record": "1W 1D 3L",
-                "last_5": "DLLLL",
-                "full_form": "DLLLL",
-                "avg_gf": 0.8,
-                "avg_ga": 1.8
+                "position": "33",
+                "record": "1W 1D 4L",
+                "last_5": "LWLLL",
+                "full_form": "LWLLL",
+                "avg_gf": 0.67,
+                "avg_ga": 1.67
             },
             "Hapoel Be'er": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
                 "position": "35",
-                "record": "0W 1D 4L",
-                "last_5": "DLLLD",
-                "full_form": "DLLLD",
-                "avg_gf": 0.4,
-                "avg_ga": 2.0
+                "record": "0W 1D 5L",
+                "last_5": "LLLLL",
+                "full_form": "LLLLL",
+                "avg_gf": 0.5,
+                "avg_ga": 2.5
             },
             "Juventus": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-                "position": "2",
-                "record": "4W 1D 0L",
-                "last_5": "WWLWW",
-                "full_form": "WWLWW",
-                "avg_gf": 3.0,
+                "position": "1",
+                "record": "5W 1D 0L",
+                "last_5": "WWWLW",
+                "full_form": "WWWLW",
+                "avg_gf": 3.33,
                 "avg_ga": 1.0
             },
             "Jagiellonia Bialystok": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
-                "position": "30",
-                "record": "1W 1D 3L",
-                "last_5": "DLLWL",
-                "full_form": "DLLWL",
-                "avg_gf": 1.0,
-                "avg_ga": 1.6
+                "position": "29",
+                "record": "1W 2D 3L",
+                "last_5": "DDLLW",
+                "full_form": "DDLLW",
+                "avg_gf": 1.17,
+                "avg_ga": 1.67
             },
             "Crystal Palace": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-                "position": "12",
-                "record": "2W 2D 1L",
-                "last_5": "DLLWL",
-                "full_form": "DLLWL",
-                "avg_gf": 2.2,
-                "avg_ga": 1.4
+                "position": "13",
+                "record": "2W 3D 1L",
+                "last_5": "DDLLW",
+                "full_form": "DDLLW",
+                "avg_gf": 2.17,
+                "avg_ga": 1.5
             },
             "Marseille": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
                 "position": "24",
-                "record": "2W 0D 3L",
-                "last_5": "WWWLW",
-                "full_form": "WWWLW",
-                "avg_gf": 0.6,
-                "avg_ga": 1.2
+                "record": "2W 1D 3L",
+                "last_5": "DWWWL",
+                "full_form": "DWWWL",
+                "avg_gf": 0.67,
+                "avg_ga": 1.17
             },
             "Celta Vigo": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
                 "position": "32",
-                "record": "1W 0D 4L",
-                "last_5": "LLLLL",
-                "full_form": "LLLLL",
+                "record": "1W 1D 4L",
+                "last_5": "DLLLL",
+                "full_form": "DLLLL",
                 "avg_gf": 1.0,
-                "avg_ga": 1.6
+                "avg_ga": 1.5
             },
             "NK Celje": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
-                "position": "28",
-                "record": "1W 2D 2L",
-                "last_5": "DWDLL",
-                "full_form": "DWDLL",
+                "position": "26",
+                "record": "1W 3D 2L",
+                "last_5": "DDWDL",
+                "full_form": "DDWDL",
                 "avg_gf": 1.0,
-                "avg_ga": 1.8
+                "avg_ga": 1.67
             },
             "Olympiacos": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
                 "position": "9",
-                "record": "3W 1D 1L",
-                "last_5": "WLWDD",
-                "full_form": "WLWDD",
-                "avg_gf": 1.2,
+                "record": "3W 2D 1L",
+                "last_5": "DWLWD",
+                "full_form": "DWLWD",
+                "avg_gf": 1.17,
                 "avg_ga": 1.0
             },
             "Omonia Nicosia": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
-                "position": "26",
-                "record": "2W 0D 3L",
-                "last_5": "DLLWW",
-                "full_form": "DLLWW",
-                "avg_gf": 1.4,
-                "avg_ga": 2.2
+                "position": "27",
+                "record": "2W 0D 4L",
+                "last_5": "LLLLW",
+                "full_form": "LLLLW",
+                "avg_gf": 1.5,
+                "avg_ga": 2.33
             },
             "Celtic": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-                "position": "25",
-                "record": "2W 0D 3L",
-                "last_5": "WWLWW",
-                "full_form": "WWLWW",
-                "avg_gf": 1.6,
-                "avg_ga": 2.4
+                "position": "19",
+                "record": "3W 0D 3L",
+                "last_5": "WWWLW",
+                "full_form": "WWWLW",
+                "avg_gf": 1.83,
+                "avg_ga": 2.33
             },
             "Stade Rennais": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-                "position": "22",
-                "record": "1W 3D 1L",
-                "last_5": "WLLDL",
-                "full_form": "WLLDL",
-                "avg_gf": 1.0,
-                "avg_ga": 1.2
+                "position": "17",
+                "record": "2W 3D 1L",
+                "last_5": "WWLLD",
+                "full_form": "WWLLD",
+                "avg_gf": 1.17,
+                "avg_ga": 1.17
             },
             "Dinamo Zagreb": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
-                "position": "17",
-                "record": "2W 1D 2L",
-                "last_5": "LWLWD",
-                "full_form": "LWLWD",
+                "position": "23",
+                "record": "2W 1D 3L",
+                "last_5": "LLWLW",
+                "full_form": "LLWLW",
                 "avg_gf": 1.0,
-                "avg_ga": 1.2
+                "avg_ga": 1.33
             },
             "AC Milan": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-                "position": "20",
-                "record": "2W 0D 3L",
+                "position": "14",
+                "record": "3W 0D 3L",
                 "last_5": "WWWWW",
                 "full_form": "WWWWW",
-                "avg_gf": 1.6,
-                "avg_ga": 1.8
+                "avg_gf": 1.83,
+                "avg_ga": 1.5
             },
             "Sunderland": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-                "position": "13",
-                "record": "2W 2D 1L",
-                "last_5": "WLLDD",
-                "full_form": "WLLDD",
-                "avg_gf": 1.0,
-                "avg_ga": 1.0
+                "position": "22",
+                "record": "2W 2D 2L",
+                "last_5": "LWLLD",
+                "full_form": "LWLLD",
+                "avg_gf": 0.83,
+                "avg_ga": 1.33
             },
             "AFC Bournemouth": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-                "position": "1",
-                "record": "5W 0D 0L",
-                "last_5": "LDWWW",
-                "full_form": "LDWWW",
-                "avg_gf": 2.6,
-                "avg_ga": 0.6
+                "position": "4",
+                "record": "5W 0D 1L",
+                "last_5": "LLDWW",
+                "full_form": "LLDWW",
+                "avg_gf": 2.5,
+                "avg_ga": 1.0
             },
             "Viktoria Plzen": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
-                "position": "19",
-                "record": "2W 0D 3L",
-                "last_5": "WWLLL",
-                "full_form": "WWLLL",
-                "avg_gf": 1.4,
-                "avg_ga": 1.4
+                "position": "16",
+                "record": "3W 0D 3L",
+                "last_5": "WWWLL",
+                "full_form": "WWWLL",
+                "avg_gf": 1.67,
+                "avg_ga": 1.5
             },
             "Bayer Leverkusen": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-                "position": "4",
-                "record": "4W 0D 1L",
-                "last_5": "DLWWW",
-                "full_form": "DLWWW",
-                "avg_gf": 2.0,
-                "avg_ga": 0.2
+                "position": "2",
+                "record": "5W 0D 1L",
+                "last_5": "WWLWW",
+                "full_form": "WWLWW",
+                "avg_gf": 2.33,
+                "avg_ga": 0.17
             },
             "Besiktas": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-                "position": "7",
-                "record": "3W 1D 1L",
-                "last_5": "WDWWW",
-                "full_form": "WDWWW",
-                "avg_gf": 2.6,
-                "avg_ga": 1.8
+                "position": "11",
+                "record": "3W 1D 2L",
+                "last_5": "LWDWW",
+                "full_form": "LWDWW",
+                "avg_gf": 2.17,
+                "avg_ga": 2.17
             },
             "Benfica": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-                "position": "5",
-                "record": "4W 0D 1L",
-                "last_5": "WWLWW",
-                "full_form": "WWLWW",
-                "avg_gf": 2.6,
-                "avg_ga": 1.4
+                "position": "3",
+                "record": "5W 0D 1L",
+                "last_5": "WWWLW",
+                "full_form": "WWWLW",
+                "avg_gf": 3.17,
+                "avg_ga": 1.33
             },
             "OFI Crete": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
-                "position": "21",
-                "record": "2W 0D 3L",
-                "last_5": "WWLLD",
-                "full_form": "WWLLD",
-                "avg_gf": 1.2,
-                "avg_ga": 1.4
+                "position": "28",
+                "record": "2W 0D 4L",
+                "last_5": "LWWLL",
+                "full_form": "LWWLL",
+                "avg_gf": 1.17,
+                "avg_ga": 2.17
             },
             "Lech Poznan": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
-                "position": "34",
-                "record": "0W 2D 3L",
-                "last_5": "DLDLL",
-                "full_form": "DLDLL",
-                "avg_gf": 0.8,
-                "avg_ga": 2.8
+                "position": "30",
+                "record": "1W 2D 3L",
+                "last_5": "WDLDL",
+                "full_form": "WDLDL",
+                "avg_gf": 1.0,
+                "avg_ga": 2.5
             },
             "Ferencvaros": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
-                "position": "3",
-                "record": "4W 1D 0L",
-                "last_5": "DWWWW",
-                "full_form": "DWWWW",
-                "avg_gf": 2.2,
-                "avg_ga": 0.6
+                "position": "5",
+                "record": "4W 1D 1L",
+                "last_5": "LDWWW",
+                "full_form": "LDWWW",
+                "avg_gf": 2.0,
+                "avg_ga": 0.83
             },
             "Levski Sofia": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
-                "position": "16",
-                "record": "2W 1D 2L",
-                "last_5": "DWWDL",
-                "full_form": "DWWDL",
-                "avg_gf": 0.8,
-                "avg_ga": 0.8
+                "position": "21",
+                "record": "2W 2D 2L",
+                "last_5": "DLWWD",
+                "full_form": "DLWWD",
+                "avg_gf": 1.17,
+                "avg_ga": 1.17
             },
             "Lillestrom": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
-                "position": "33",
-                "record": "0W 2D 3L",
-                "last_5": "LWDWW",
-                "full_form": "LWDWW",
-                "avg_gf": 0.4,
-                "avg_ga": 2.0
+                "position": "34",
+                "record": "0W 3D 3L",
+                "last_5": "DLWDW",
+                "full_form": "DLWDW",
+                "avg_gf": 0.83,
+                "avg_ga": 2.17
             },
             "Lyon": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-                "position": "14",
-                "record": "2W 2D 1L",
-                "last_5": "WLDWL",
-                "full_form": "WLDWL",
-                "avg_gf": 1.2,
-                "avg_ga": 1.4
+                "position": "18",
+                "record": "2W 3D 1L",
+                "last_5": "DWLDW",
+                "full_form": "DWLDW",
+                "avg_gf": 1.33,
+                "avg_ga": 1.5
             },
             "Union St.-Gilloise": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
-                "position": "6",
-                "record": "3W 2D 0L",
-                "last_5": "WDWWW",
-                "full_form": "WDWWW",
-                "avg_gf": 2.4,
-                "avg_ga": 0.8
+                "position": "7",
+                "record": "3W 3D 0L",
+                "last_5": "DWDWW",
+                "full_form": "DWDWW",
+                "avg_gf": 2.33,
+                "avg_ga": 1.0
             },
             "RB Salzburg": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
-                "position": "18",
-                "record": "2W 1D 2L",
-                "last_5": "WDWLW",
-                "full_form": "WDWLW",
+                "position": "12",
+                "record": "3W 1D 2L",
+                "last_5": "WWDWL",
+                "full_form": "WWDWL",
                 "avg_gf": 1.0,
-                "avg_ga": 1.6
+                "avg_ga": 1.33
             },
             "Sparta Prague": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
-                "position": "29",
-                "record": "1W 1D 3L",
-                "last_5": "DLLDW",
-                "full_form": "DLLDW",
-                "avg_gf": 1.6,
-                "avg_ga": 2.0
+                "position": "31",
+                "record": "1W 1D 4L",
+                "last_5": "LLLLD",
+                "full_form": "LLLLD",
+                "avg_gf": 1.33,
+                "avg_ga": 1.83
             },
             "Real Sociedad": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-                "position": "27",
-                "record": "1W 2D 2L",
-                "last_5": "LLLLL",
-                "full_form": "LLLLL",
-                "avg_gf": 2.0,
-                "avg_ga": 1.2
+                "position": "20",
+                "record": "2W 2D 2L",
+                "last_5": "WLLLL",
+                "full_form": "WLLLL",
+                "avg_gf": 2.17,
+                "avg_ga": 1.33
             },
             "Torreense": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
-                "position": "23",
-                "record": "2W 0D 3L",
-                "last_5": "DLWLL",
-                "full_form": "DLWLL",
-                "avg_gf": 1.6,
-                "avg_ga": 2.2
+                "position": "25",
+                "record": "2W 0D 4L",
+                "last_5": "LLLWL",
+                "full_form": "LLLWL",
+                "avg_gf": 1.67,
+                "avg_ga": 2.33
             }
         },
         "fixtures": [
@@ -1017,327 +945,327 @@
         "teams": {
             "Kairat Almaty": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
-                "position": "23",
-                "record": "1W 2D 1L",
-                "last_5": "WDLDL",
-                "full_form": "WDLDL",
-                "avg_gf": 1.0,
-                "avg_ga": 1.75
+                "position": "24",
+                "record": "1W 2D 2L",
+                "last_5": "LWDLD",
+                "full_form": "LWDLD",
+                "avg_gf": 0.8,
+                "avg_ga": 2.0
             },
             "Universitatea Craiova": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
-                "position": "15",
-                "record": "2W 1D 1L",
-                "last_5": "LWWDL",
-                "full_form": "LWWDL",
-                "avg_gf": 1.5,
-                "avg_ga": 1.5
+                "position": "8",
+                "record": "3W 1D 1L",
+                "last_5": "WLWWD",
+                "full_form": "WLWWD",
+                "avg_gf": 1.8,
+                "avg_ga": 1.2
             },
             "F.C. København": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
-                "position": "12",
-                "record": "2W 1D 1L",
-                "last_5": "DDLLW",
-                "full_form": "DDLLW",
-                "avg_gf": 1.75,
-                "avg_ga": 1.25
+                "position": "15",
+                "record": "2W 2D 1L",
+                "last_5": "DDDLL",
+                "full_form": "DDDLL",
+                "avg_gf": 1.6,
+                "avg_ga": 1.2
             },
             "FC Lugano": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
-                "position": "6",
-                "record": "3W 0D 1L",
-                "last_5": "LWWWD",
-                "full_form": "LWWWD",
-                "avg_gf": 2.75,
-                "avg_ga": 1.5
+                "position": "7",
+                "record": "3W 1D 1L",
+                "last_5": "DLWWW",
+                "full_form": "DLWWW",
+                "avg_gf": 2.4,
+                "avg_ga": 1.4
             },
             "Getafe": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-                "position": "34",
-                "record": "0W 1D 3L",
-                "last_5": "LLDLL",
-                "full_form": "LLDLL",
-                "avg_gf": 0.75,
-                "avg_ga": 2.0
+                "position": "25",
+                "record": "1W 1D 3L",
+                "last_5": "WLLDL",
+                "full_form": "WLLDL",
+                "avg_gf": 1.4,
+                "avg_ga": 1.8
             },
             "Inter D'Escaldes": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
-                "position": "28",
-                "record": "1W 0D 3L",
-                "last_5": "DLLLD",
-                "full_form": "DLLLD",
+                "position": "32",
+                "record": "1W 0D 4L",
+                "last_5": "LWLLL",
+                "full_form": "LWLLL",
                 "avg_gf": 1.0,
-                "avg_ga": 1.75
+                "avg_ga": 2.2
             },
             "Iberia 1999": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
-                "position": "24",
-                "record": "1W 1D 2L",
-                "last_5": "DLDLL",
-                "full_form": "DLDLL",
-                "avg_gf": 0.75,
-                "avg_ga": 1.25
+                "position": "27",
+                "record": "1W 1D 3L",
+                "last_5": "LWLDL",
+                "full_form": "LWLDL",
+                "avg_gf": 0.6,
+                "avg_ga": 1.2
             },
             "Red Star Belgrade": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
-                "position": "19",
-                "record": "1W 2D 1L",
-                "last_5": "DWDLL",
-                "full_form": "DWDLL",
-                "avg_gf": 1.75,
-                "avg_ga": 1.75
+                "position": "16",
+                "record": "2W 2D 1L",
+                "last_5": "WDWDL",
+                "full_form": "WDWDL",
+                "avg_gf": 1.6,
+                "avg_ga": 1.4
             },
             "KuPS Kuopio": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
                 "position": "36",
-                "record": "0W 1D 3L",
-                "last_5": "LDLLW",
-                "full_form": "LDLLW",
-                "avg_gf": 0.5,
-                "avg_ga": 2.5
+                "record": "0W 1D 4L",
+                "last_5": "DLDLL",
+                "full_form": "DLDLL",
+                "avg_gf": 0.4,
+                "avg_ga": 2.2
             },
             "CSKA Sofia": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
-                "position": "32",
-                "record": "0W 1D 3L",
-                "last_5": "LLDLL",
-                "full_form": "LLDLL",
-                "avg_gf": 1.25,
-                "avg_ga": 2.0
+                "position": "26",
+                "record": "1W 1D 3L",
+                "last_5": "DLLDL",
+                "full_form": "DLLDL",
+                "avg_gf": 1.2,
+                "avg_ga": 1.6
             },
             "Lincoln Red Imps": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
-                "position": "29",
-                "record": "1W 0D 3L",
-                "last_5": "LWLLW",
-                "full_form": "LWLLW",
-                "avg_gf": 1.0,
-                "avg_ga": 2.0
+                "position": "34",
+                "record": "1W 0D 4L",
+                "last_5": "LLWLL",
+                "full_form": "LLWLL",
+                "avg_gf": 0.8,
+                "avg_ga": 2.4
             },
             "FC Midtjylland": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
-                "position": "25",
-                "record": "1W 1D 2L",
-                "last_5": "WDWWD",
-                "full_form": "WDWWD",
-                "avg_gf": 1.0,
-                "avg_ga": 2.0
+                "position": "21",
+                "record": "2W 1D 2L",
+                "last_5": "WWDWW",
+                "full_form": "WWDWW",
+                "avg_gf": 1.6,
+                "avg_ga": 1.6
             },
             "Riga FC": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
-                "position": "27",
-                "record": "0W 3D 1L",
-                "last_5": "LDDDW",
-                "full_form": "LDDDW",
-                "avg_gf": 0.75,
-                "avg_ga": 1.25
+                "position": "33",
+                "record": "0W 3D 2L",
+                "last_5": "LLDDD",
+                "full_form": "LLDDD",
+                "avg_gf": 0.8,
+                "avg_ga": 2.2
             },
             "Atalanta": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-                "position": "14",
-                "record": "2W 1D 1L",
-                "last_5": "DWWDW",
-                "full_form": "DWWDW",
-                "avg_gf": 1.75,
-                "avg_ga": 1.5
+                "position": "6",
+                "record": "3W 1D 1L",
+                "last_5": "WDWWD",
+                "full_form": "WDWWD",
+                "avg_gf": 2.6,
+                "avg_ga": 1.4
             },
             "SC Freiburg": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-                "position": "9",
-                "record": "3W 0D 1L",
-                "last_5": "DWDWW",
-                "full_form": "DWDWW",
-                "avg_gf": 1.5,
-                "avg_ga": 1.5
+                "position": "4",
+                "record": "4W 0D 1L",
+                "last_5": "WDWDW",
+                "full_form": "WDWDW",
+                "avg_gf": 1.6,
+                "avg_ga": 1.4
             },
             "Panathinaikos": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
-                "position": "5",
-                "record": "3W 0D 1L",
-                "last_5": "WWLWW",
-                "full_form": "WWLWW",
-                "avg_gf": 2.75,
-                "avg_ga": 1.5
+                "position": "11",
+                "record": "3W 0D 2L",
+                "last_5": "LWWLW",
+                "full_form": "LWWLW",
+                "avg_gf": 2.4,
+                "avg_ga": 1.6
             },
             "SK Brann": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
-                "position": "13",
-                "record": "2W 1D 1L",
-                "last_5": "LWLWD",
-                "full_form": "LWLWD",
-                "avg_gf": 2.0,
-                "avg_ga": 1.75
+                "position": "9",
+                "record": "3W 1D 1L",
+                "last_5": "WLWLW",
+                "full_form": "WLWLW",
+                "avg_gf": 1.8,
+                "avg_ga": 1.4
             },
             "Braga": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-                "position": "10",
-                "record": "2W 1D 1L",
-                "last_5": "WDWWW",
-                "full_form": "WDWWW",
-                "avg_gf": 1.5,
-                "avg_ga": 0.75
+                "position": "19",
+                "record": "2W 1D 2L",
+                "last_5": "LWDWW",
+                "full_form": "LWDWW",
+                "avg_gf": 1.2,
+                "avg_ga": 0.8
             },
             "Trabzonspor": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-                "position": "8",
-                "record": "3W 0D 1L",
+                "position": "3",
+                "record": "4W 0D 1L",
                 "last_5": "WWWWW",
                 "full_form": "WWWWW",
                 "avg_gf": 2.0,
-                "avg_ga": 1.0
+                "avg_ga": 0.8
             },
             "Jablonec": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
-                "position": "18",
-                "record": "1W 2D 1L",
-                "last_5": "WDDLW",
-                "full_form": "WDDLW",
-                "avg_gf": 1.25,
-                "avg_ga": 1.0
+                "position": "23",
+                "record": "1W 2D 2L",
+                "last_5": "LWDDL",
+                "full_form": "LWDDL",
+                "avg_gf": 1.0,
+                "avg_ga": 1.2
             },
             "AGF": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
-                "position": "17",
-                "record": "1W 2D 1L",
-                "last_5": "DWWWW",
-                "full_form": "DWWWW",
-                "avg_gf": 1.25,
-                "avg_ga": 0.75
+                "position": "14",
+                "record": "2W 2D 1L",
+                "last_5": "WDWWW",
+                "full_form": "WDWWW",
+                "avg_gf": 1.2,
+                "avg_ga": 0.6
             },
             "FC Twente": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-                "position": "7",
-                "record": "3W 0D 1L",
-                "last_5": "LLWLW",
-                "full_form": "LLWLW",
-                "avg_gf": 2.25,
+                "position": "12",
+                "record": "3W 0D 2L",
+                "last_5": "LLLWL",
+                "full_form": "LLLWL",
+                "avg_gf": 1.8,
                 "avg_ga": 1.0
             },
             "Brighton & Hove Albion": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-                "position": "2",
-                "record": "3W 1D 0L",
-                "last_5": "DDLWL",
-                "full_form": "DDLWL",
-                "avg_gf": 2.25,
-                "avg_ga": 0.0
+                "position": "5",
+                "record": "3W 2D 0L",
+                "last_5": "DDDLW",
+                "full_form": "DDDLW",
+                "avg_gf": 2.2,
+                "avg_ga": 0.4
             },
             "AS Monaco": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
                 "position": "1",
-                "record": "4W 0D 0L",
-                "last_5": "WWWDD",
-                "full_form": "WWWDD",
-                "avg_gf": 2.5,
-                "avg_ga": 0.75
+                "record": "4W 1D 0L",
+                "last_5": "DWWWD",
+                "full_form": "DWWWD",
+                "avg_gf": 2.4,
+                "avg_ga": 1.0
             },
             "Egnatia": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
-                "position": "21",
-                "record": "1W 2D 1L",
-                "last_5": "WLDDL",
-                "full_form": "WLDDL",
-                "avg_gf": 1.0,
-                "avg_ga": 1.25
+                "position": "17",
+                "record": "2W 2D 1L",
+                "last_5": "DWLDD",
+                "full_form": "DWLDD",
+                "avg_gf": 1.4,
+                "avg_ga": 1.2
             },
             "Kauno Zalgiris": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
-                "position": "31",
-                "record": "1W 0D 3L",
-                "last_5": "WLLLW",
-                "full_form": "WLLLW",
-                "avg_gf": 0.75,
-                "avg_ga": 2.75
+                "position": "35",
+                "record": "1W 0D 4L",
+                "last_5": "DWLLL",
+                "full_form": "DWLLL",
+                "avg_gf": 0.8,
+                "avg_ga": 2.8
             },
             "FC Thun": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
-                "position": "30",
-                "record": "1W 0D 3L",
-                "last_5": "LWLLD",
-                "full_form": "LWLLD",
-                "avg_gf": 0.75,
-                "avg_ga": 1.75
+                "position": "31",
+                "record": "1W 0D 4L",
+                "last_5": "DLWLL",
+                "full_form": "DLWLL",
+                "avg_gf": 1.0,
+                "avg_ga": 2.0
             },
             "KAA Gent": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
-                "position": "22",
-                "record": "1W 2D 1L",
-                "last_5": "LDLWD",
-                "full_form": "LDLWD",
-                "avg_gf": 0.5,
-                "avg_ga": 0.75
+                "position": "18",
+                "record": "2W 2D 1L",
+                "last_5": "DLDLW",
+                "full_form": "DLDLW",
+                "avg_gf": 1.0,
+                "avg_ga": 1.0
             },
             "Hajduk Split": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png",
-                "position": "16",
-                "record": "2W 0D 2L",
-                "last_5": "LLWWW",
-                "full_form": "LLWWW",
-                "avg_gf": 0.75,
-                "avg_ga": 1.0
+                "position": "22",
+                "record": "2W 0D 3L",
+                "last_5": "LLLWW",
+                "full_form": "LLLWW",
+                "avg_gf": 0.6,
+                "avg_ga": 1.6
             },
             "FC Nordsjælland": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
-                "position": "20",
-                "record": "1W 2D 1L",
-                "last_5": "DLWWW",
-                "full_form": "DLWWW",
-                "avg_gf": 1.5,
-                "avg_ga": 1.75
+                "position": "13",
+                "record": "2W 2D 1L",
+                "last_5": "WDLWW",
+                "full_form": "WDLWW",
+                "avg_gf": 2.0,
+                "avg_ga": 1.4
             },
             "Heart of Midlothian": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-                "position": "33",
-                "record": "0W 1D 3L",
-                "last_5": "DWWLW",
-                "full_form": "DWWLW",
+                "position": "28",
+                "record": "1W 1D 3L",
+                "last_5": "WWWWL",
+                "full_form": "WWWWL",
                 "avg_gf": 1.0,
-                "avg_ga": 2.25
+                "avg_ga": 1.8
             },
             "Borac Banja Luka": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
-                "position": "26",
-                "record": "1W 0D 3L",
-                "last_5": "LLWLW",
-                "full_form": "LLWLW",
-                "avg_gf": 1.25,
-                "avg_ga": 1.75
+                "position": "30",
+                "record": "1W 0D 4L",
+                "last_5": "LLLWL",
+                "full_form": "LLLWL",
+                "avg_gf": 1.0,
+                "avg_ga": 1.6
             },
             "Mjällby AIF": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
-                "position": "11",
-                "record": "2W 1D 1L",
-                "last_5": "LLDDW",
-                "full_form": "LLDDW",
-                "avg_gf": 1.25,
-                "avg_ga": 0.5
+                "position": "20",
+                "record": "2W 1D 2L",
+                "last_5": "LLLDD",
+                "full_form": "LLLDD",
+                "avg_gf": 1.0,
+                "avg_ga": 0.6
             },
             "Pafos": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
-                "position": "35",
-                "record": "0W 1D 3L",
-                "last_5": "LLDLW",
-                "full_form": "LLDLW",
-                "avg_gf": 0.75,
-                "avg_ga": 2.25
+                "position": "29",
+                "record": "1W 1D 3L",
+                "last_5": "WLLDL",
+                "full_form": "WLLDL",
+                "avg_gf": 0.8,
+                "avg_ga": 1.8
             },
             "Sint-Truidense": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
-                "position": "3",
-                "record": "3W 1D 0L",
-                "last_5": "DWDWD",
-                "full_form": "DWDWD",
-                "avg_gf": 1.5,
-                "avg_ga": 0.25
+                "position": "2",
+                "record": "4W 1D 0L",
+                "last_5": "DDWDW",
+                "full_form": "DDWDW",
+                "avg_gf": 1.6,
+                "avg_ga": 0.2
             },
             "Ajax Amsterdam": {
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-                "position": "4",
-                "record": "3W 0D 1L",
-                "last_5": "WWDWW",
-                "full_form": "WWDWW",
-                "avg_gf": 3.25,
-                "avg_ga": 0.75
+                "position": "10",
+                "record": "3W 0D 2L",
+                "last_5": "DWWDW",
+                "full_form": "DWWDW",
+                "avg_gf": 2.6,
+                "avg_ga": 1.0
             }
         },
         "fixtures": [
@@ -2029,31 +1957,31 @@
     },
     "International - Friendly / Nations": {
         "teams": {
-            "Peru": {
-                "logo": "https://a.espncdn.com/i/teamlogos/countries/500/per.png",
+            "United States": {
+                "logo": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
                 "position": "-",
-                "record": "1W 1D 3L",
-                "last_5": "WLLDL",
-                "full_form": "WLLDL",
+                "record": "5W 0D 0L",
+                "last_5": "WWWWW",
+                "full_form": "WWWWW",
                 "avg_gf": 1.4,
                 "avg_ga": 1.25
             },
-            "Panama": {
-                "logo": "https://a.espncdn.com/i/teamlogos/countries/500/pan.png",
+            "Jamaica": {
+                "logo": "https://a.espncdn.com/i/teamlogos/countries/500/jam.png",
                 "position": "-",
-                "record": "1W 2D 2L",
-                "last_5": "WDDLL",
-                "full_form": "WDDLL",
+                "record": "2W 1D 2L",
+                "last_5": "LWDWL",
+                "full_form": "LWDWL",
                 "avg_gf": 1.4,
                 "avg_ga": 1.25
             }
         },
         "fixtures": [
             {
-                "home": "Peru",
-                "away": "Panama",
-                "date": "2026-12-09",
-                "time": "23:00"
+                "home": "United States",
+                "away": "Jamaica",
+                "date": "2026-12-13",
+                "time": "20:30"
             }
         ]
     }
