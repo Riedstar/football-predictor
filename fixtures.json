@@ -1274,8 +1274,8 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
                 "position": "9",
                 "record": "3W 2D 1L",
-                "last_5": "DWDWL",
-                "full_form": "DWDWL",
+                "last_5": "DWWDW",
+                "full_form": "DWWDW",
                 "avg_gf": 1.17,
                 "avg_ga": 1.0
             },
@@ -2185,55 +2185,31 @@
     },
     "Portugal - Primeira Liga": {
         "teams": {
-            "Braga": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-                "position": "6",
-                "record": "7W 3D 5L",
-                "last_5": "WWLLW",
-                "full_form": "WWLLW",
+            "Santa Clara": {
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
+                "position": "4",
+                "record": "7W 5D 3L",
+                "last_5": "DLDWL",
+                "full_form": "DLDWL",
+                "avg_gf": 1.4,
+                "avg_ga": 0.87
+            },
+            "Estrela": {
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
+                "position": "14",
+                "record": "3W 6D 6L",
+                "last_5": "DLWDW",
+                "full_form": "DLWDW",
                 "avg_gf": 1.47,
-                "avg_ga": 1.27
-            },
-            "Académico de Viseu": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
-                "position": "8",
-                "record": "6W 3D 6L",
-                "last_5": "LDLLL",
-                "full_form": "LDLLL",
-                "avg_gf": 1.33,
-                "avg_ga": 1.47
-            },
-            "Sporting CP": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-                "position": "3",
-                "record": "10W 3D 2L",
-                "last_5": "WWWDW",
-                "full_form": "WWWDW",
-                "avg_gf": 2.27,
-                "avg_ga": 1.07
-            },
-            "Estoril": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
-                "position": "18",
-                "record": "1W 3D 10L",
-                "last_5": "LWDLL",
-                "full_form": "LWDLL",
-                "avg_gf": 0.64,
-                "avg_ga": 1.86
+                "avg_ga": 1.8
             }
         },
         "fixtures": [
             {
-                "home": "Braga",
-                "away": "Académico de Viseu",
-                "date": "2026-12-22",
-                "time": "18:45"
-            },
-            {
-                "home": "Sporting CP",
-                "away": "Estoril",
-                "date": "2026-12-22",
-                "time": "20:45"
+                "home": "Santa Clara",
+                "away": "Estrela",
+                "date": "2026-12-27",
+                "time": "15:30"
             }
         ]
     },
