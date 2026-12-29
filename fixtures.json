@@ -1028,8 +1028,8 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
                 "position": "14",
                 "record": "3W 0D 3L",
-                "last_5": "WWWWD",
-                "full_form": "WWWWD",
+                "last_5": "WWWWW",
+                "full_form": "WWWWW",
                 "avg_gf": 1.5,
                 "avg_ga": 1.33
             },
@@ -1643,8 +1643,8 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
                 "position": "14",
                 "record": "3W 1D 2L",
-                "last_5": "WWLLW",
-                "full_form": "WWLLW",
+                "last_5": "WWWLL",
+                "full_form": "WWWLL",
                 "avg_gf": 1.67,
                 "avg_ga": 1.0
             },
@@ -2161,78 +2161,54 @@
     },
     "Portugal - Primeira Liga": {
         "teams": {
-            "Maritimo": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
-                "position": "17",
-                "record": "2W 3D 9L",
-                "last_5": "DWLLL",
-                "full_form": "DWLLL",
-                "avg_gf": 1.0,
-                "avg_ga": 2.07
+            "Casa Pia": {
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+                "position": "16",
+                "record": "2W 5D 8L",
+                "last_5": "DLDDL",
+                "full_form": "DLDDL",
+                "avg_gf": 0.67,
+                "avg_ga": 1.67
             },
-            "Braga": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-                "position": "6",
-                "record": "7W 3D 5L",
-                "last_5": "WWLLW",
-                "full_form": "WWLLW",
-                "avg_gf": 1.47,
-                "avg_ga": 1.27
+            "FC Famalicao": {
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+                "position": "10",
+                "record": "4W 5D 6L",
+                "last_5": "LDWLW",
+                "full_form": "LDWLW",
+                "avg_gf": 1.53,
+                "avg_ga": 1.67
             },
-            "Gil Vicente": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
-                "position": "5",
-                "record": "7W 3D 5L",
-                "last_5": "WLLWW",
-                "full_form": "WLLWW",
-                "avg_gf": 1.0,
+            "Benfica": {
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+                "position": "2",
+                "record": "13W 1D 1L",
+                "last_5": "DWWWW",
+                "full_form": "DWWWW",
+                "avg_gf": 3.07,
                 "avg_ga": 0.93
             },
-            "Arouca": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
-                "position": "7",
-                "record": "6W 5D 4L",
-                "last_5": "DDLDL",
-                "full_form": "DDLDL",
-                "avg_gf": 1.13,
-                "avg_ga": 0.87
-            },
-            "FC Porto": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-                "position": "1",
-                "record": "14W 1D 0L",
-                "last_5": "WWWWD",
-                "full_form": "WWWWD",
-                "avg_gf": 2.53,
-                "avg_ga": 0.8
-            },
-            "C.D. Nacional": {
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
-                "position": "11",
-                "record": "5W 2D 8L",
-                "last_5": "DWLWW",
-                "full_form": "DWLWW",
-                "avg_gf": 1.0,
-                "avg_ga": 1.67
+            "Sporting CP": {
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+                "position": "3",
+                "record": "10W 3D 2L",
+                "last_5": "WWWDW",
+                "full_form": "WWWDW",
+                "avg_gf": 2.27,
+                "avg_ga": 1.07
             }
         },
         "fixtures": [
             {
-                "home": "Maritimo",
-                "away": "Braga",
-                "date": "2026-12-28",
-                "time": "18:00"
-            },
-            {
-                "home": "Gil Vicente",
-                "away": "Arouca",
-                "date": "2026-12-28",
+                "home": "Casa Pia",
+                "away": "FC Famalicao",
+                "date": "2026-12-29",
                 "time": "18:45"
             },
             {
-                "home": "FC Porto",
-                "away": "C.D. Nacional",
-                "date": "2026-12-28",
+                "home": "Benfica",
+                "away": "Sporting CP",
+                "date": "2026-12-29",
                 "time": "20:45"
             }
         ]
